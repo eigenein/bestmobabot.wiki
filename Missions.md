@@ -733,140 +733,155 @@
       "args": {
         "progress": [
           {
+            "v": 123,
             "defenders": {
-              "input": [],
-              "heroes": {}
+              "heroes": {},
+              "input": []
             },
             "attackers": {
+              "heroes": {
+                "7": {
+                  "isDead": false,
+                  "hp": 8605,
+                  "energy": 600
+                },
+                "12": {
+                  "isDead": false,
+                  "hp": 8305,
+                  "energy": 800
+                },
+                "4": {
+                  "isDead": false,
+                  "hp": 8542,
+                  "energy": 764
+                },
+                "6": {
+                  "isDead": false,
+                  "hp": 6265,
+                  "energy": 400
+                },
+                "15": {
+                  "isDead": false,
+                  "hp": 9980,
+                  "energy": 700
+                }
+              },
               "input": [
                 "auto",
                 0,
                 0
-              ],
-              "heroes": {
-                "7": {
-                  "isDead": false,
-                  "energy": 0,
-                  "hp": 8605
-                },
-                "12": {
-                  "isDead": false,
-                  "energy": 400,
-                  "hp": 8305
-                },
-                "4": {
-                  "isDead": false,
-                  "energy": 106,
-                  "hp": 13373
-                },
-                "6": {
-                  "isDead": false,
-                  "energy": 0,
-                  "hp": 6265
-                },
-                "15": {
-                  "isDead": false,
-                  "energy": 400,
-                  "hp": 9980
-                }
-              }
+              ]
             },
             "b": 0,
-            "v": 123,
-            "seed": 1008952095
+            "seed": 15764786
           },
           {
+            "v": 123,
             "defenders": {
-              "input": [],
-              "heroes": {}
+              "heroes": {},
+              "input": []
             },
             "attackers": {
-              "input": [
-                "auto",
-                0,
-                0
-              ],
               "heroes": {
                 "7": {
                   "isDead": false,
-                  "energy": 400,
-                  "hp": 8605
+                  "hp": 8605,
+                  "energy": 800
                 },
                 "12": {
                   "isDead": false,
-                  "energy": 800,
-                  "hp": 8305
+                  "hp": 8305,
+                  "energy": 300
                 },
                 "4": {
                   "isDead": false,
-                  "energy": 223,
-                  "hp": 13133
+                  "hp": 1208,
+                  "energy": 799
                 },
                 "6": {
                   "isDead": false,
-                  "energy": 100,
-                  "hp": 6265
+                  "hp": 6265,
+                  "energy": 700
                 },
                 "15": {
                   "isDead": false,
-                  "energy": 800,
-                  "hp": 9980
+                  "hp": 9980,
+                  "energy": 1000
                 }
-              }
+              },
+              "input": [
+                "auto",
+                0,
+                0,
+                "cast",
+                41,
+                4.090000000000003,
+                4,
+                "cast",
+                77,
+                7.637000000000015,
+                12,
+                "cast",
+                143,
+                13.802000000000007,
+                15
+              ]
             },
             "b": 0,
-            "v": 123,
-            "seed": 1008952094
+            "seed": 15764787
           },
           {
+            "v": 123,
             "defenders": {
-              "input": [],
-              "heroes": {}
+              "heroes": {},
+              "input": []
             },
             "attackers": {
-              "input": [
-                "auto",
-                0,
-                0
-              ],
               "heroes": {
                 "7": {
                   "isDead": false,
-                  "energy": 400,
-                  "hp": 8605
+                  "hp": 8605,
+                  "energy": 800
                 },
                 "12": {
                   "isDead": false,
-                  "energy": 1000,
-                  "hp": 8305
+                  "hp": 8305,
+                  "energy": 400
                 },
                 "4": {
                   "isDead": false,
-                  "energy": 627,
-                  "hp": 13072
+                  "hp": 1208,
+                  "energy": 899
                 },
                 "6": {
                   "isDead": false,
-                  "energy": 100,
-                  "hp": 6265
+                  "hp": 6265,
+                  "energy": 700
                 },
                 "15": {
                   "isDead": false,
-                  "energy": 800,
-                  "hp": 9980
+                  "hp": 9980,
+                  "energy": 700
                 }
-              }
+              },
+              "input": [
+                "auto",
+                0,
+                0,
+                "auto",
+                0,
+                0
+              ]
             },
             "b": 0,
-            "v": 123,
-            "seed": 1008952093
+            "seed": 15764784
           }
         ],
         "result": {
           "win": true,
           "stars": 3
         },
-        "id": 4
+        "id": 49
       },
       "ident": "body"
     }
