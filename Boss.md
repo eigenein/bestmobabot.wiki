@@ -761,6 +761,12 @@
 }
 ```
 
+#### Loose
+
+```json
+{"session":null,"calls":[{"name":"bossEndBattle","args":{"progress":[{"defenders":{"input":[],"heroes":{"1":{"isDead":false,"energy":800,"hp":25103}}},"attackers":{"input":["auto",0,0],"heroes":{}},"b":0,"seed":2963506312,"v":123}],"result":{"stars":0,"win":false}},"ident":"body"}]}
+```
+
 #### Response
 
 ```json
