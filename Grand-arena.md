@@ -1,6 +1,401 @@
 ### Request
 
 ```json
+{"session":null,"calls":[{"name":"grandFindEnemies","args":{},"ident":"body"}]}
+```
+
+### Response
+
+```json
+{
+  "date": 1520453588.9873569,
+  "results": [
+    {
+      "ident": "body",
+      "result": {
+        "response": [
+          {
+            "userId": "896298",
+            "place": "1183",
+            "heroes": [
+              [
+                {
+                  "id": 4,
+                  "level": 87,
+                  "color": 10,
+                  "star": 4
+                },
+                {
+                  "id": 25,
+                  "level": 88,
+                  "color": 10,
+                  "star": 5
+                },
+                {
+                  "id": 15,
+                  "level": 86,
+                  "color": 10,
+                  "star": 5
+                },
+                {
+                  "id": 10,
+                  "level": 84,
+                  "color": 9,
+                  "star": 5
+                },
+                {
+                  "id": 7,
+                  "level": 74,
+                  "color": 9,
+                  "star": 4
+                }
+              ],
+              [
+                {
+                  "id": 21,
+                  "level": 63,
+                  "color": 8,
+                  "star": 5
+                },
+                {
+                  "id": 18,
+                  "level": 72,
+                  "color": 9,
+                  "star": 4
+                },
+                {
+                  "id": 8,
+                  "level": 75,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 23,
+                  "level": 69,
+                  "color": 9,
+                  "star": 4
+                },
+                {
+                  "id": 20,
+                  "level": 82,
+                  "color": 8,
+                  "star": 4
+                }
+              ],
+              [
+                {
+                  "id": 11,
+                  "level": 67,
+                  "color": 9,
+                  "star": 3
+                },
+                {
+                  "id": 27,
+                  "level": 83,
+                  "color": 9,
+                  "star": 5
+                },
+                {
+                  "id": 12,
+                  "level": 83,
+                  "color": 10,
+                  "star": 3
+                },
+                {
+                  "id": 30,
+                  "level": 84,
+                  "color": 9,
+                  "star": 6
+                },
+                {
+                  "id": 14,
+                  "level": 63,
+                  "color": 8,
+                  "star": 3
+                }
+              ]
+            ],
+            "power": "219425",
+            "user": {
+              "id": "896298",
+              "accountId": "45967077",
+              "name": "\u0414\u043c\u0438\u0442\u0440\u0438\u0439",
+              "lastLoginTime": "1502558798",
+              "serverId": "10",
+              "level": "120",
+              "clanId": "5219",
+              "clanRole": "3",
+              "avatarId": "1",
+              "isChatModerator": false,
+              "frameId": null,
+              "clanTitle": "Anarchy",
+              "clanIcon": {
+                "flagColor1": 0,
+                "flagColor2": 7,
+                "flagShape": 16,
+                "iconColor": 19,
+                "iconShape": 5
+              }
+            }
+          },
+          {
+            "userId": "938979",
+            "place": "1276",
+            "heroes": [
+              [
+                {
+                  "id": 27,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 25,
+                  "level": 86,
+                  "color": 9,
+                  "star": 6
+                },
+                {
+                  "id": 12,
+                  "level": 66,
+                  "color": 8,
+                  "star": 3
+                },
+                {
+                  "id": 18,
+                  "level": 70,
+                  "color": 9,
+                  "star": 5
+                },
+                {
+                  "id": 15,
+                  "level": 69,
+                  "color": 9,
+                  "star": 5
+                }
+              ],
+              [
+                {
+                  "id": 39,
+                  "level": 60,
+                  "color": 7,
+                  "star": 3
+                },
+                {
+                  "id": 4,
+                  "level": 56,
+                  "color": 7,
+                  "star": 3
+                },
+                {
+                  "id": 10,
+                  "level": 53,
+                  "color": 7,
+                  "star": 4
+                },
+                {
+                  "id": 6,
+                  "level": 68,
+                  "color": 8,
+                  "star": 3
+                },
+                {
+                  "id": 7,
+                  "level": 69,
+                  "color": 9,
+                  "star": 5
+                }
+              ],
+              [
+                {
+                  "id": 1,
+                  "level": 52,
+                  "color": 7,
+                  "star": 3
+                },
+                {
+                  "id": 2,
+                  "level": 55,
+                  "color": 7,
+                  "star": 3
+                },
+                {
+                  "id": 28,
+                  "level": 53,
+                  "color": 7,
+                  "star": 3
+                },
+                {
+                  "id": 35,
+                  "level": 69,
+                  "color": 9,
+                  "star": 3
+                },
+                {
+                  "id": 14,
+                  "level": 47,
+                  "color": 7,
+                  "star": 3
+                }
+              ]
+            ],
+            "power": "208398",
+            "user": {
+              "id": "938979",
+              "accountId": "156262736",
+              "name": "\u041b\u044e\u0441\u044f",
+              "lastLoginTime": "1520355026",
+              "serverId": "10",
+              "level": "100",
+              "clanId": "11806",
+              "clanRole": "2",
+              "avatarId": "202",
+              "isChatModerator": false,
+              "frameId": 1,
+              "clanTitle": "\u041f\u0420\u0415\u0414\u0410\u041d\u041d\u042b\u0415",
+              "clanIcon": {
+                "flagColor1": 7,
+                "flagColor2": 19,
+                "flagShape": 5,
+                "iconColor": 15,
+                "iconShape": 28
+              }
+            }
+          },
+          {
+            "userId": "849705",
+            "place": "1375",
+            "heroes": [
+              [
+                {
+                  "id": 2,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 9,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 19,
+                  "level": 62,
+                  "color": 8,
+                  "star": 5
+                },
+                {
+                  "id": 30,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 23,
+                  "level": 62,
+                  "color": 8,
+                  "star": 5
+                }
+              ],
+              [
+                {
+                  "id": 11,
+                  "level": 62,
+                  "color": 8,
+                  "star": 5
+                },
+                {
+                  "id": 25,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 3,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 18,
+                  "level": 62,
+                  "color": 8,
+                  "star": 6
+                },
+                {
+                  "id": 15,
+                  "level": 62,
+                  "color": 8,
+                  "star": 5
+                }
+              ],
+              [
+                {
+                  "id": 21,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 12,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 8,
+                  "level": 62,
+                  "color": 8,
+                  "star": 4
+                },
+                {
+                  "id": 10,
+                  "level": 62,
+                  "color": 8,
+                  "star": 5
+                },
+                {
+                  "id": 7,
+                  "level": 62,
+                  "color": 8,
+                  "star": 5
+                }
+              ]
+            ],
+            "power": "171901",
+            "user": {
+              "id": "849705",
+              "accountId": "91695493",
+              "name": "\u0421\u0435\u0440\u0433\u0435\u0439",
+              "lastLoginTime": "1520438709",
+              "serverId": "10",
+              "level": "120",
+              "clanId": "5412",
+              "clanRole": "255",
+              "avatarId": "30",
+              "isChatModerator": false,
+              "frameId": null,
+              "clanTitle": "\u041f\u0435\u0442\u0440 \u0412\u0435\u043b\u0438\u043a\u0438\u0439",
+              "clanIcon": {
+                "flagColor1": 19,
+                "flagColor2": 1,
+                "flagShape": 5,
+                "iconColor": 7,
+                "iconShape": 40
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+### Request
+
+```json
 {
   "calls": [
     {
